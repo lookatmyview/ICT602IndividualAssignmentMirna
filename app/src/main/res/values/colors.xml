@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#FFD600</color>
+    <!--  bright lightning yellow  -->
+    <color name="primary_dark">#FFC400</color>
+    <!--  status bar  -->
+    <color name="accent">#FFB300</color>
+    <!--  + button  -->
+    <color name="highlight">#8A6D00</color>
+    <!--  dark gold for headings / final cost (readable on white)  -->
+    <color name="surface_light">#FFFDF2</color>
+    <color name="text_dark">#212121</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
