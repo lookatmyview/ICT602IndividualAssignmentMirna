@@ -63,7 +63,7 @@
                 android:autoLink="web"
                 android:gravity="center"
                 android:linksClickable="true"
-                android:text="https://github.com/YOUR-USERNAME/ElectricityBill"
+                android:text="https://tinyurl.com/ICT602IndivAssgMirna"
                 android:textSize="16sp" />
 
             <TextView
