@@ -1,5 +1,4 @@
 <resources>
-    <!-- Forced LIGHT theme (no dark mode, as required for the demo video) -->
     <style name="Theme.ElectricityBill" parent="Theme.MaterialComponents.Light.NoActionBar">
         <item name="colorPrimary">@color/primary</item>
         <item name="colorPrimaryVariant">@color/primary_dark</item>
